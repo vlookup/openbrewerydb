@@ -1,7 +1,7 @@
 # 🍻 Open Brewery DB Dataset
 
 <!-- ALL-CONTRIBUTORS-BADGE:START - Do not remove or modify this section -->
-[![All Contributors](https://img.shields.io/badge/all_contributors-86-orange.svg?style=flat-square)](#contributors-)
+[![All Contributors](https://img.shields.io/badge/all_contributors-89-orange.svg?style=flat-square)](#contributors-)
 <!-- ALL-CONTRIBUTORS-BADGE:END -->
 
 ![Open Brewery DB Logo](obdb-logo-md.jpg)
@@ -355,6 +355,9 @@ Thanks goes to these wonderful people ([emoji key](https://allcontributors.org/d
     <tr>
       <td align="center" valign="top" width="14.28%"><a href="https://github.com/k-kreitzer"><img src="https://avatars.githubusercontent.com/u/57009336?v=4?s=100" width="100px;" alt="k-kreitzer"/><br /><sub><b>k-kreitzer</b></sub></a><br /><a href="#data-k-kreitzer" title="Data">🔣</a></td>
       <td align="center" valign="top" width="14.28%"><a href="https://github.com/nlbrouwerij"><img src="https://avatars.githubusercontent.com/u/342081418?v=4?s=100" width="100px;" alt="nlbrouwerij"/><br /><sub><b>nlbrouwerij</b></sub></a><br /><a href="#data-nlbrouwerij" title="Data">🔣</a></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://github.com/vlookup"><img src="https://avatars.githubusercontent.com/u/7464196?v=4?s=100" width="100px;" alt="Patrick Wheeler"/><br /><sub><b>Patrick Wheeler</b></sub></a><br /><a href="#data-vlookup" title="Data">🔣</a></td>
+      <td align="center" valign="top" width="14.28%"><a href="http://www.hoerold.de/"><img src="https://avatars.githubusercontent.com/u/196336?v=4?s=100" width="100px;" alt="Oliver Hörold"/><br /><sub><b>Oliver Hörold</b></sub></a><br /><a href="#data-omphteliba" title="Data">🔣</a></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://andrbzz.substack.com/"><img src="https://avatars.githubusercontent.com/u/11338226?v=4?s=100" width="100px;" alt="Andrea Bozzo"/><br /><sub><b>Andrea Bozzo</b></sub></a><br /><a href="#data-AndreaBozzo" title="Data">🔣</a></td>
     </tr>
   </tbody>
 </table>
@@ -368,10 +371,10 @@ This project follows the [all-contributors](https://github.com/all-contributors/
 
 ## 📊 Statistics
 
-> Last updated: 2026-12-04
+> Last updated: 2026-12-09
 
 ### Overview
-- Total Breweries: 12,753
+- Total Breweries: 12,757
 - Data Completeness: 79.0%
 
 ### 🏛 Top 10 States by Brewery Count
@@ -379,7 +382,7 @@ This project follows the [all-contributors](https://github.com/all-contributors/
 |-------|-------|
 | California | 919 |
 | Bayern | 597 |
-| Washington | 529 |
+| Washington | 530 |
 | Colorado | 450 |
 | New York | 420 |
 | Michigan | 375 |
@@ -391,24 +394,24 @@ This project follows the [all-contributors](https://github.com/all-contributors/
 ### 🍺 Brewery Types Distribution
 | Type | Count | Percentage |
 |------|--------|------------|
-| micro | 6,280 | 49.2% |
-| brewpub | 3,951 | 31.0% |
-| closed | 662 | 5.2% |
+| micro | 6,273 | 49.2% |
+| brewpub | 3,948 | 30.9% |
+| closed | 676 | 5.3% |
 | planning | 628 | 4.9% |
 | contract | 626 | 4.9% |
-| regional | 232 | 1.8% |
+| regional | 231 | 1.8% |
 | large | 141 | 1.1% |
 | taproom | 77 | 0.6% |
 | proprietor | 67 | 0.5% |
 | bar | 45 | 0.4% |
-| nano | 30 | 0.2% |
+| nano | 31 | 0.2% |
 | beergarden | 7 | 0.1% |
 | cidery | 7 | 0.1% |
 
 ### 🌆 Top 10 Cities by Brewery Count
 | City | Count |
 |------|--------|
-| Seattle, Washington | 94 |
+| Seattle, Washington | 95 |
 | Denver, Colorado | 92 |
 | San Diego, California | 91 |
 | Portland, Oregon | 86 |
@@ -417,12 +420,12 @@ This project follows the [all-contributors](https://github.com/all-contributors/
 | Austin, Texas | 49 |
 | Berlin, Berlin | 41 |
 | Houston, Texas | 40 |
-| Auckland, Auckland | 40 |
+| Minneapolis, Minnesota | 40 |
 
 ### 🌍 By Country
 | Country | Count | Percentage |
 |---------|------------|------------|
-| United States | 8,363 | 65.6% |
+| United States | 8,367 | 65.6% |
 | Germany | 1,445 | 11.3% |
 | Netherlands | 841 | 6.6% |
 | Australia | 514 | 4.0% |
